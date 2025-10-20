@@ -126,4 +126,4 @@ else:
 # ================================
 # 🎯 FOOTER
 # ================================
-st.markdown("<br><hr><div style='text-align:center;color:#555;'>Built with ❤️ using Streamlit + Gemini API</div>", unsafe_allow_html=True)
+st.markdown("<br><hr><div style='text-align:center;color:#555;'></div>", unsafe_allow_html=True)
