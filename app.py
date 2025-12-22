@@ -6,7 +6,7 @@ import re
 # 🔑 CONFIGURATION
 # ================================
 st.set_page_config(page_title="YouTube Comment Moderator 🎥", page_icon="🎬", layout="wide")
-genai.configure(api_key="AIzaSyAtX1QJdv-y5xasT3elZ-fqQiPZUT8kwpY")  # Replace with your actual Gemini API key
+genai.configure(api_key="AIzaSyDttEcYOhWD9fZFY73DDo7kNKFr3SucWNI")  # Replace with your actual Gemini API key
 
 # ================================
 # 🤖 GEMINI SETUP
