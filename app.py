@@ -6,7 +6,10 @@ import re
 # 🔑 CONFIGURATION
 # ================================
 st.set_page_config(page_title="YouTube Comment Moderator 🎥", page_icon="🎬", layout="wide")
-genai.configure(api_key="AIzaSyDttEcYOhWD9fZFY73DDo7kNKFr3SucWNI")  # Replace with your actual Gemini API key
+if "GEMINI_API_KEY" in st.secrets:
+    genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
+else:
+    st.error("API Key not found in secrets. Please check your secrets.toml file.")  # Replace with your actual Gemini API key
 
 # ================================
 # 🤖 GEMINI SETUP
